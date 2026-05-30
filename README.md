@@ -1,2 +1,2 @@
-# Hello-wide-world
+# Hello-world
 This repo is for practicing the Github Flow 
